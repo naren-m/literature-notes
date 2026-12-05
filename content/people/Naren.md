@@ -5,7 +5,7 @@ type: permanent
 category: "People"
 tags: ["profile", "people", "kubernetes", "networking", "ai-workflow"]
 status: complete
-related: ["[[Sutra]]", "[[Persistent LLM wikis make synthesis compounding]]", "[[kubernetes]]", "[[ramayanam]]"]
+related: ["[[Sutra]]", "[[Persistent LLM wikis make synthesis compounding]]", "[[kubernetes]]", "[[ramayanam]]", "[[How I learn]]", "[[First principles thinking]]"]
 ---
 
 # Naren
@@ -27,6 +27,7 @@ Owner of this vault. Read this before answering him.
 ## Learning
 
 - Everything in this vault, built on top of what is already here.
+- How he learns best → [[How I learn]]. Method → [[First principles thinking]].
 - Idea → production with AI, no slop. Humans and agents work in the same repo.
 - Next: [[ramayanam]], physics, mathematics, language skills.
 - Long aim: a sutra text for computer science and AI. [[Sutra]]

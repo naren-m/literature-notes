@@ -5,7 +5,7 @@ type: "research"
 category: "Legacy/Pages"
 tags: ["ramayanam"]
 status: "draft"
-related: ["[[Naren]]", "[[Agastya]]"]
+related: ["[[Naren]]", "[[Agastya]]", "[[Embeddings API vs prompt improver]]"]
 ---
 
 # ramayanam

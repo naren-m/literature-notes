@@ -5,7 +5,7 @@ type: "permanent"
 category: "Computer Science/Security"
 tags: ["security"]
 status: "draft"
-related: ["[[Cryptography]]", "[[STRIDE]]", "[[Buffer Overflows]]", "[[DLL Preloading Attack]]", "[[Elevation of Privilege]]", "[[Information Disclosure]]", "[[Initialization Vector]]", "[[LOJAX]]", "[[Zero Day Attack]]"]
+related: ["[[Cryptography]]", "[[STRIDE]]", "[[Buffer Overflows]]", "[[DLL Preloading Attack]]", "[[Elevation of Privilege]]", "[[Information Disclosure]]", "[[Initialization Vector]]", "[[LOJAX]]", "[[Zero Day Attack]]", "[[Splunk SVD-2026-1015]]"]
 ---
 
 # Security Vulnerabilities

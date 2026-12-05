@@ -5,7 +5,7 @@ type: permanent
 category: "Computer Science/Machine Learning"
 tags: ["machine-learning", "deep-learning"]
 status: draft
-related: ["[[RNN]]", "[[LSTM]]"]
+related: ["[[RNN]]", "[[LSTM]]", "[[Transformer attention]]", "[[Tokens, embeddings, vectors, matrices]]"]
 ---
 # Transformers
 

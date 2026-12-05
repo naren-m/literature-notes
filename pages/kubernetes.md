@@ -5,7 +5,7 @@ type: "research"
 category: "Legacy/Pages"
 tags: ["devops", "kubernetes"]
 status: "draft"
-related: ["[[Naren]]"]
+related: ["[[Naren]]", "[[CSI topology]]"]
 ---
 
 # kubernetes

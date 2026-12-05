@@ -23,7 +23,7 @@ Map. Start at the top of a section, follow the arrows.
 
 Protect → [[Confidentiality]] · [[Integrity]] · [[Availability]] ([[CIA Triad]])
 
-- Hide: [[Encryption]], [[Block Cipher]], [[Initialization Vector]], [[Public Key]], [[Key exchange]], [[Multifernet]]
+- Hide: [[Encryption]], [[Block Cipher]] → [[AES-256]], [[Initialization Vector]], [[Public Key]], [[Key exchange]], [[Multifernet]]
 - Prove nothing changed: [[Hashing]], [[Hash Algorithms]], [[Checksum]], [[Fingerprint]]
 - Prove who sent it: [[Message Authentication Code]], [[HMAC]], [[Digital signatures]]
 - Randomness: [[ENTROPY]]
@@ -47,6 +47,7 @@ Protect → [[Confidentiality]] · [[Integrity]] · [[Availability]] ([[CIA Tria
 - Side channels: [[Side Channel Attack]], [[Cache prefetching]]
 - Supply chain / firmware: [[DLL Preloading Attack]], [[LOJAX]]
 - Unknown unknowns: [[Zero Day Attack]], [[Security Vulnerabilities]]
+- A real advisory, taken apart: [[Splunk SVD-2026-1015]]
 
 ## Who are you?
 
@@ -54,7 +55,7 @@ Protect → [[Confidentiality]] · [[Integrity]] · [[Availability]] ([[CIA Tria
 
 ## Coding practices
 
-- Tests: [[Testing Principles]], [[Testing Pyramid]], [[Test Driven Dev]]
+- Tests: [[Testing Principles]], [[Testing Pyramid]] → [[Test levels by what is real]], [[Test Driven Dev]]
 - Keep it healthy: [[Maintaining code base]], [[Friday cleaning]], [[One percent rule]], [[aggregation of marginal gains]]
 - Ideas: [[Unix philosophy]], [[Idempotence]], [[Leaky abstraction]]
 - Python: [[Python Decorators]], [[Decorator Pattern]], [[Hello World]]
@@ -63,11 +64,16 @@ Protect → [[Confidentiality]] · [[Integrity]] · [[Availability]] ([[CIA Tria
 ## Design & systems
 
 - [[design_patterns|Design patterns]], [[DesigningDistributedSystems]]
-- Inbox: [[systemdesign inbox]], [[kubernetes]]
+- Data: [[Sync vs async replication]]
+- Network: [[WebSockets]]
+- Concurrency: [[Deadlock]]
+- Inbox: [[systemdesign inbox]], [[kubernetes]] → [[CSI topology]]
 
 ## Machine learning & LLMs
 
 - Sequences: [[RNN]] → [[LSTM]]
+- Transformers: [[Tokens, embeddings, vectors, matrices]] → [[Transformers]] → [[Transformer attention]]
+- Retrieval: [[RAG]], [[Embeddings API vs prompt improver]]
 - LLMs: [[Key-value Cache]], [[Persistent LLM wikis make synthesis compounding]] ← [[LLM Wiki]]
 
 ## Across domains

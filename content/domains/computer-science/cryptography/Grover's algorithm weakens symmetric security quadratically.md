@@ -6,7 +6,7 @@ category: "Computer Science/Cryptography"
 tags: ["cryptography", "quantum-computing", "encryption"]
 status: "draft"
 source: "[[How Quantum Computers Break Encryption: First Principles]]"
-related: ["[[Encryption]]", "[[Block Cipher]]", "[[ENTROPY]]", "[[Quantum attacks depend on exploitable mathematical structure]]"]
+related: ["[[Encryption]]", "[[Block Cipher]]", "[[ENTROPY]]", "[[Quantum attacks depend on exploitable mathematical structure]]", "[[AES-256]]"]
 ---
 
 # Grover's algorithm weakens symmetric security quadratically

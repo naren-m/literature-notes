@@ -5,7 +5,7 @@ type: "permanent"
 category: "Computer Science/Cryptography"
 tags: ["cryptography", "encryption"]
 status: "draft"
-related: ["[[Encryption]]", "[[Cryptography]]", "[[Hashing]]", "[[Initialization Vector]]", "[[ENTROPY]]", "[[Grover's algorithm weakens symmetric security quadratically]]", "[[Hash Algorithms]]"]
+related: ["[[Encryption]]", "[[Cryptography]]", "[[Hashing]]", "[[Initialization Vector]]", "[[ENTROPY]]", "[[Grover's algorithm weakens symmetric security quadratically]]", "[[Hash Algorithms]]", "[[AES-256]]"]
 ---
 
 # Block Cipher

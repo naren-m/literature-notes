@@ -5,6 +5,7 @@ type: "research"
 category: "Legacy/Pages"
 tags: ["system-design", "inbox"]
 status: "draft"
+related: ["[[WebSockets]]"]
 ---
 
 # systemdesign inbox

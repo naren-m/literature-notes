@@ -5,7 +5,7 @@ type: "permanent"
 category: "Mathematics/General"
 tags: ["math"]
 status: "draft"
-related: ["[[Pythagorean Theorem]]", "[[Bhuja koti karani nyayam]]", "[[Sulba Sutras]]"]
+related: ["[[Pythagorean Theorem]]", "[[Bhuja koti karani nyayam]]", "[[Sulba Sutras]]", "[[sin cos tan]]"]
 ---
 
 # Bhuja koti karani nyayam

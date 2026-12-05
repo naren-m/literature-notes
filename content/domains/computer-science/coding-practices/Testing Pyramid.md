@@ -6,7 +6,7 @@ category: "Computer Science/Coding Practices"
 tags: ["testing", "software-engineering"]
 status: "draft"
 source: "http://www.agilenutshell.com/episodes/41-testing-pyramid"
-related: ["[[Testing Principles]]", "[[Test Driven Dev]]", "[[Maintaining code base]]"]
+related: ["[[Testing Principles]]", "[[Test Driven Dev]]", "[[Maintaining code base]]", "[[Test levels by what is real]]"]
 ---
 
 # Testing Pyramid

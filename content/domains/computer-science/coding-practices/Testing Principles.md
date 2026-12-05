@@ -5,7 +5,7 @@ type: "permanent"
 category: "Computer Science/Coding Practices"
 tags: ["testing", "quality", "maintainability"]
 status: "complete"
-related: ["[[Testing Pyramid]]", "[[Test Driven Dev]]", "[[State Coverage]]", "[[Idempotence]]", "[[Maintaining code base]]"]
+related: ["[[Testing Pyramid]]", "[[Test Driven Dev]]", "[[State Coverage]]", "[[Idempotence]]", "[[Maintaining code base]]", "[[Test levels by what is real]]"]
 ---
 
 # Testing Principles

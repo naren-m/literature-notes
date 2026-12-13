@@ -171,6 +171,8 @@ Even with Grover's speedup:
 
 The quantum threat is specifically about **[[Key exchange|key exchange]]** (RSA/ECC), not about **[[Encryption|data encryption]]** (AES).
 
+> **Watch-out (chat, 2025-12-09):** "quantum-safe AES" ≠ quantum-safe system. The AES key is usually exchanged with RSA/ECC. Break that handshake and the AES-256 data is open. That exchange is what gets replaced. → [[Harvest now decrypt later makes key exchange urgent]]
+
 ---
 
 ## Symmetric vs Asymmetric Summary
@@ -183,6 +185,20 @@ The quantum threat is specifically about **[[Key exchange|key exchange]]** (RSA/
 ---
 
 Source: [Post-Quantum Cryptography](https://blog.cloudflare.com/pq-2025/)
+
+## Chat capture (2025-12-09)
+
+Inbox issue #39. Learned 2025-12-09 in a first-principles [chat](https://claude.ai/chat/2edca58a-b233-40fa-8327-ffa7984fc3c0) on this article.
+
+In one line: Shor exploits the math structure of RSA and ECC. AES has no such structure; Grover only halves its key strength. So replace key exchange now, signatures later.
+
+Watch-outs:
+- "Quantum-safe AES" doesn't mean the system is safe: the AES key is usually exchanged with RSA/ECC. That exchange is what gets replaced.
+- NIST defines its post-quantum security levels by comparison to AES.
+
+Key terms:
+- **Q-day:** when a quantum computer can break RSA/ECC.
+- **ML-KEM:** NIST's post-quantum key encapsulation standard.
 
 ## Distilled permanent notes
 

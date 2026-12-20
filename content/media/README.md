@@ -85,5 +85,6 @@ Map. Source-bound notes: quotes, highlights, transcripts. Distilled ideas live i
 
 ### Videos
 - [[sangam_history_of_indian_science]]
+- [[Pravachanam on pramana and Sathari]]
 
 All notes, one line each → [INDEX](../../INDEX.md)

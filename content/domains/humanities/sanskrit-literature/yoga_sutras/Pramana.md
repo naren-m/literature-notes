@@ -5,7 +5,7 @@ type: permanent
 category: "Humanities/Sanskrit Literature"
 tags: ["yoga", "sanskrit", "mind"]
 status: draft
-related: ["[[YogaSutras]]", "[[Prathyaksha]]", "[[Anumaana]]", "[[Aagama]]", "[[viparyaya]]", "[[Vikalpa]]", "[[nidra]]", "[[smrthi]]", "[[NyayaSutra]]"]
+related: ["[[YogaSutras]]", "[[Prathyaksha]]", "[[Anumaana]]", "[[Aagama]]", "[[viparyaya]]", "[[Vikalpa]]", "[[nidra]]", "[[smrthi]]", "[[NyayaSutra]]", "[[Pravachanam on pramana and Sathari]]"]
 ---
 # Pramana (प्रमाण)
 
@@ -14,10 +14,15 @@ pratyakṣa-anumāna-āgamāḥ pramāṇāni - [[YogaSutras]] 1.7
 Means of right knowledge. How you know what you know.
 
 - pra + mā = measure out. The four words:
-  - pramā = right knowledge
-  - pramātā = the knower
-  - prameya = what is known
-  - pramāṇa = the means
+  - pramā = right knowledge. Comes through the means.
+  - pramātā = the knower. Knowledge settles there.
+  - prameya = what is known. The means reveals it.
+  - pramāṇa = the means. The medium knowledge must pass through.
+- Where seekers go wrong: the means, not the knowledge or the knower.
+  - Pramā is there.
+  - Pramātā is there; plenty aspire.
+  - Gap: how to read the source (śāstra, teacher) → [[Aagama]].
+  - Vedāntic reading: pramā = Brahman. Nyāya reading: pramā = any valid cognition. → [[Pravachanam on pramana and Sathari]]
 - First of the five vṛttis (YS 1.6). Others: [[viparyaya]] (wrong knowledge), [[Vikalpa]] (only words), [[nidra]], [[smrthi]].
 - Right knowledge is still a vṛtti. yogaś citta-vṛtti-nirodhaḥ (YS 1.2) stills this too, not only the wrong ones.
 

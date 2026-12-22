@@ -157,8 +157,10 @@ Permanent notes should usually include:
 - a precise title
 - a short statement of the core idea
 - explanation in your own words
-- links to related notes
+- links to related notes (aim for at least 2 when the context exists)
 - optional examples, implications, or contrasts
+
+Keep large quotes out of permanent notes. They belong in the literature note.
 
 A good permanent note is:
 
